@@ -30,5 +30,24 @@ En donde definimos un nombre para el repositorio y una pequeña descripción del
 
 8. Clonar nuestro proyecto en el computador usando el siguiente código:
 
-`Git clone [Link que obtuvimos previamente de la ventana de clonación]`
+`git clone [Link que obtuvimos previamente de la ventana de clonación]`
 
+En caso de que se necesite agregar algún archivo se debe digitar:
+
+`git add [Nombre del archivo]`
+
+Si se necesita agregar todos los archivos se deberá digitar:
+
+`git add -A`
+
+10. Verificamos el Estado del proyecto en la consola digitando lo siguiente:
+
+`git status`
+
+11. Digitar el siguiente comando:
+
+`git commit -m "mensaje..."`
+
+12. Finalizamos y guardamos todos los cambios realizados usando el siguiente código en la consola de GitBash:
+
+`git push`
